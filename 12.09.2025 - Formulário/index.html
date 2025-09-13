@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <main>
+        <i class="fa-brands fa-github"></i>
+        <div class="div-main">
+            <h2 class="h3cadastro">Cadastro</h2>
+            <!-- TAG FORM -> obrigatória -->
+            <!-- 'action' - o que fazer quando enviar o formulário -->
+            <!-- 'method' - protocolos HTTP (hyper text transfer protocol) (GET, POST ...) -->
+
+            <!-- uma label é sempre "for" uma input -->
+            <form action="#" method="get">
+                <label for="nome">Nome <i class="fa-solid fa-file-signature"></i></label>
+                <input placeholder="José da Silva" name="nome" type="text" required>
+
+                <label for="email">E-mail <i class="fa-solid fa-envelope"></i></label>
+                <input type="email" name="email">
+
+                <label for="idade">Idade <i class="fa-solid fa-clock"></i></label>
+                <input name="idade" type="number" min="0" max="115" required>
+                <!-- existe o step (anda de 2 em 2 ou etc) -->
+
+                <label for="sexo">Sexo <i class="fa-solid fa-venus-mars"></i></label>
+                <select name="sexo" for="sexo" required>
+                    <option disabled selected value="na">Seleciona uma opção</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                    <option value="prefiro_não_comentar">Prefiro não comentar</option>
+                    <option value="croassaint">Croassant</option>
+                </select>
+
+                <label for="senha">Senha <i class="fa-solid fa-key"></i></label>
+                <input minlength="5" name="senha" type="password" required>
+
+                <label for="dataHoje">Data de hoje <i class="fa-solid fa-calendar"></i></label>
+                <input name="dataHoje" type="date" required>
+
+                <label for="placa">Placa do carro </label>
+                <input name="placa" type="text" placeholder="AAA0A00 ou AAA0000"
+                    pattern="[A-Z]{3}[0-9]{1}[A-Z]{1}[0-9]{2}|[A-Z]{3}[0-9]{4}">
+
+                <button type="submit">Enviar formulário</button>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>
